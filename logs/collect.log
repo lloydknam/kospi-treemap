@@ -1,10 +1,10 @@
 naver stocks 937
 naver marketStatus OPEN trade date 2026-12-02 00:00:00 use False
-probe 005930 194,600 2026-12-02T15:10:23+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '194,600', 'localTradedAt': '2026-12-02T15:10:44.108+09:00'} 1630
-probe 000660 1,277,000 2026-12-02T15:10:23+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,276,000', 'localTradedAt': '2026-12-02T15:10:44.108+09:00'} 1630
+probe 005930 194,800 2026-12-02T16:11:23+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '194,700', 'localTradedAt': '2026-12-02T16:11:48.515+09:00'} 1630
+probe 000660 1,287,000 2026-12-02T16:11:22+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,286,000', 'localTradedAt': '2026-12-02T16:11:48.515+09:00'} 1630
 
 1 Failed download:
-['018260.KS']: OperationalError('database is locked')
+['064400.KS']: OperationalError('database is locked')
 batch 0 got 79
 batch 80 got 159
 batch 160 got 239
@@ -20,10 +20,10 @@ batch 880 got 936
 tickers with prices 936 of 937
 share-ratio tickers 114
 naver-filled tickers for None : 0
-dropped 27
+dropped 28
   drop ('007070', 'GS리테일', 'jump', np.float64(0.34))
   drop ('005180', '빙그레', 'jump', np.float64(0.54))
-  drop ('094800', '맵스리얼티', 'px mismatch', np.float64(1.68))
+  drop ('094800', '맵스리얼티', 'px mismatch', np.float64(1.67))
   drop ('011810', 'STX', 'px mismatch', np.float64(22.36))
   drop ('161000', '애경케미칼', 'jump', np.float64(0.59))
   drop ('000070', '삼양홀딩스', 'jump', np.float64(0.46))
@@ -33,8 +33,8 @@ dropped 27
   drop ('000300', 'DH오토넥스', 'px mismatch', np.float64(5020.53))
   drop ('298000', '효성화학', 'jump', np.float64(0.41))
   drop ('210980', 'SK디앤디', 'jump', np.float64(0.33))
-  drop ('119650', 'KC코트렐', 'px mismatch', np.float64(1.72))
   drop ('002210', '동성제약', 'jump', np.float64(0.85))
+  drop ('119650', 'KC코트렐', 'px mismatch', np.float64(1.72))
   drop ('007610', '선도전기', 'jump', np.float64(1.18))
   drop ('214330', '금호에이치티', 'jump', np.float64(0.77))
   drop ('109070', '주성코퍼레이션', 'jump', np.float64(0.38))
@@ -48,7 +48,8 @@ dropped 27
   drop ('006490', '프리티', 'jump', np.float64(0.48))
   drop ('019685', '대교우B', 'jump', np.float64(1.0))
   drop ('145210', '다이나믹디자인', 'jump', np.float64(9.0))
-saved 426101 rows 473 days 909 tickers
+  drop ('001527', '동양2우B', 'jump', np.float64(0.38))
+saved 425654 rows 473 days 908 tickers
 index rows 473
-intraday raw rows 2512
-intraday bars 1797 days 5 last ['2026-12-02 15:30', 5327.67]
+intraday raw rows 2520
+intraday bars 1805 days 5 last ['2026-12-02 15:30', 5348.86]
