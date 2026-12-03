@@ -1,7 +1,7 @@
 naver stocks 937
 naver marketStatus OPEN trade date 2026-12-03 00:00:00 use False
-probe 005930 200,000 2026-12-03T16:40:24+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '200,000', 'localTradedAt': '2026-12-03T16:40:50.64+09:00'} 1630
-probe 000660 1,335,000 2026-12-03T16:40:23+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,335,000', 'localTradedAt': '2026-12-03T16:40:50.64+09:00'} 1630
+probe 005930 200,500 2026-12-03T18:14:22+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '200,500', 'localTradedAt': '2026-12-03T18:14:41.883+09:00'} 1630
+probe 000660 1,338,000 2026-12-03T18:14:25+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,338,000', 'localTradedAt': '2026-12-03T18:14:41.883+09:00'} 1630
 batch 0 got 80
 batch 80 got 160
 batch 160 got 240
