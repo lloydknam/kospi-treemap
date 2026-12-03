@@ -1,7 +1,7 @@
 naver stocks 937
 naver marketStatus OPEN trade date 2026-12-03 00:00:00 use False
-probe 005930 200,500 2026-12-03T18:14:22+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '200,500', 'localTradedAt': '2026-12-03T18:14:41.883+09:00'} 1630
-probe 000660 1,338,000 2026-12-03T18:14:25+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,338,000', 'localTradedAt': '2026-12-03T18:14:41.883+09:00'} 1630
+probe 005930 200,000 2026-12-03T19:42:21+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '200,000', 'localTradedAt': '2026-12-03T19:42:21.262+09:00'} 1630
+probe 000660 1,333,000 2026-12-03T19:42:19+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,333,000', 'localTradedAt': '2026-12-03T19:42:21.262+09:00'} 1630
 batch 0 got 80
 batch 80 got 160
 batch 160 got 240
@@ -20,7 +20,7 @@ naver-filled tickers for None : 0
 dropped 28
   drop ('007070', 'GS리테일', 'jump', np.float64(0.34))
   drop ('005180', '빙그레', 'jump', np.float64(0.54))
-  drop ('094800', '맵스리얼티', 'px mismatch', np.float64(1.67))
+  drop ('094800', '맵스리얼티', 'jump', np.float64(0.47))
   drop ('011810', 'STX', 'px mismatch', np.float64(22.36))
   drop ('161000', '애경케미칼', 'jump', np.float64(0.59))
   drop ('000070', '삼양홀딩스', 'jump', np.float64(0.46))
@@ -43,8 +43,8 @@ dropped 28
   drop ('015020', '이스타코', 'jump', np.float64(1.0))
   drop ('008600', '윌비스', 'jump', np.float64(8.74))
   drop ('006490', '프리티', 'jump', np.float64(0.48))
-  drop ('019685', '대교우B', 'jump', np.float64(1.0))
   drop ('145210', '다이나믹디자인', 'jump', np.float64(9.0))
+  drop ('019685', '대교우B', 'jump', np.float64(1.0))
   drop ('001527', '동양2우B', 'jump', np.float64(0.38))
 saved 427388 rows 474 days 909 tickers
 index rows 474
