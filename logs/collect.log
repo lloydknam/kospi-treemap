@@ -4,7 +4,7 @@ probe 005930 190,900 2026-12-04T20:20:23+09:00 CLOSE {'tradingSessionType': 'AFT
 probe 000660 1,268,000 2026-12-04T20:20:26+09:00 CLOSE {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'CLOSE', 'overPrice': '1,268,000', 'localTradedAt': '2026-12-04T20:00:00+09:00'} 1630
 
 1 Failed download:
-['090430.KS']: OperationalError('database is locked')
+['010950.KS']: OperationalError('database is locked')
 batch 0 got 79
 batch 80 got 159
 batch 160 got 239
