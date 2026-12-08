@@ -1,7 +1,7 @@
 naver stocks 937
-naver marketStatus CLOSE trade date 2026-12-08 00:00:00 use True
-probe 005930 186,200 2026-12-08T20:20:22+09:00 CLOSE {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'CLOSE', 'overPrice': '186,200', 'localTradedAt': '2026-12-08T20:00:00+09:00'} 1630
-probe 000660 1,261,000 2026-12-08T20:20:26+09:00 CLOSE {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'CLOSE', 'overPrice': '1,260,000', 'localTradedAt': '2026-12-08T20:00:00+09:00'} 1630
+naver marketStatus PREOPEN trade date 2026-12-09 00:00:00 use False
+probe 005930 187,000 2026-12-09T00:00:00+09:00 PREOPEN {'tradingSessionType': 'PRE_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '185,300', 'localTradedAt': '2026-12-09T08:35:16.522+09:00'} 1630
+probe 000660 1,270,000 2026-12-09T00:00:00+09:00 PREOPEN {'tradingSessionType': 'PRE_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,253,000', 'localTradedAt': '2026-12-09T08:35:16.522+09:00'} 1630
 batch 0 got 80
 batch 80 got 160
 batch 160 got 240
@@ -47,8 +47,6 @@ dropped 28
   drop ('145210', '다이나믹디자인', 'jump', np.float64(9.0))
   drop ('001527', '동양2우B', 'jump', np.float64(1.02))
 saved 430114 rows 477 days 909 tickers
-naver index resp {'stockEndType': 'index', 'itemCode': 'KOSPI', 'reutersCode': 'KOSPI', 'symbolCode': 'KOSPI', 'stockName': '코스피', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/IndexKOSPI.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/IndexKOSPI.png', 'closePrice': '5,328.41', 'compareToPreviousClosePrice': '104.47', 'compareToPreviousPrice': {'code': '2', 't
-index filled from naver 2026-12-08 00:00:00 5328.41
-index rows 477
+index rows 476
 intraday raw rows 2520
-intraday bars 1805 days 5 last ['2026-12-08 15:30', 5328.41]
+intraday bars 1804 days 5 last ['2026-12-08 14:59', 5300.74]
