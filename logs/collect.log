@@ -2,21 +2,24 @@ naver stocks 937
 naver marketStatus CLOSE trade date 2026-12-08 00:00:00 use True
 probe 005930 186,200 2026-12-08T20:20:22+09:00 CLOSE {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'CLOSE', 'overPrice': '186,200', 'localTradedAt': '2026-12-08T20:00:00+09:00'} 1630
 probe 000660 1,261,000 2026-12-08T20:20:26+09:00 CLOSE {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'CLOSE', 'overPrice': '1,260,000', 'localTradedAt': '2026-12-08T20:00:00+09:00'} 1630
-batch 0 got 80
-batch 80 got 160
-batch 160 got 240
-batch 240 got 320
-batch 320 got 400
-batch 400 got 480
-batch 480 got 560
-batch 560 got 640
-batch 640 got 720
-batch 720 got 800
-batch 800 got 880
-batch 880 got 937
-tickers with prices 937 of 937
-share-ratio tickers 115
-naver-filled tickers for 2026-12-08 00:00:00 : 27
+
+1 Failed download:
+['000810.KS']: OperationalError('database is locked')
+batch 0 got 79
+batch 80 got 159
+batch 160 got 239
+batch 240 got 319
+batch 320 got 399
+batch 400 got 479
+batch 480 got 559
+batch 560 got 639
+batch 640 got 719
+batch 720 got 799
+batch 800 got 879
+batch 880 got 936
+tickers with prices 936 of 937
+share-ratio tickers 114
+naver-filled tickers for 2026-12-08 00:00:00 : 932
 dropped 28
   drop ('007070', 'GS리테일', 'jump', np.float64(0.34))
   drop ('005180', '빙그레', 'jump', np.float64(0.54))
@@ -46,7 +49,9 @@ dropped 28
   drop ('019685', '대교우B', 'jump', np.float64(1.0))
   drop ('145210', '다이나믹디자인', 'jump', np.float64(9.0))
   drop ('001527', '동양2우B', 'jump', np.float64(1.02))
-saved 430114 rows 477 days 909 tickers
+saved 429637 rows 477 days 908 tickers
+naver index resp {'stockEndType': 'index', 'itemCode': 'KOSPI', 'reutersCode': 'KOSPI', 'symbolCode': 'KOSPI', 'stockName': '코스피', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/IndexKOSPI.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/IndexKOSPI.png', 'closePrice': '5,328.41', 'compareToPreviousClosePrice': '104.47', 'compareToPreviousPrice': {'code': '2', 't
+index filled from naver 2026-12-08 00:00:00 5328.41
 index rows 477
 intraday raw rows 2520
 intraday bars 1805 days 5 last ['2026-12-08 15:30', 5328.41]
