@@ -1,32 +1,29 @@
-naver stocks 937
+naver stocks 936
 naver marketStatus OPEN trade date 2026-12-10 00:00:00 use False
-probe 005930 190,100 2026-12-10T09:18:21+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '190,200', 'localTradedAt': '2026-12-10T09:19:00.578+09:00'} 1630
-probe 000660 1,295,000 2026-12-10T09:18:22+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,296,000', 'localTradedAt': '2026-12-10T09:19:00.578+09:00'} 1630
-
-1 Failed download:
-['028050.KS']: OperationalError('database is locked')
-batch 0 got 79
-batch 80 got 159
-batch 160 got 239
-batch 240 got 319
-batch 320 got 399
-batch 400 got 479
-batch 480 got 559
-batch 560 got 639
-batch 640 got 719
-batch 720 got 799
-batch 800 got 879
+probe 005930 186,500 2026-12-10T10:09:17+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '186,500', 'localTradedAt': '2026-12-10T10:09:20.693+09:00'} 1630
+probe 000660 1,269,000 2026-12-10T10:09:16+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,270,000', 'localTradedAt': '2026-12-10T10:09:20.693+09:00'} 1630
+batch 0 got 80
+batch 80 got 160
+batch 160 got 240
+batch 240 got 320
+batch 320 got 400
+batch 400 got 480
+batch 480 got 560
+batch 560 got 640
+batch 640 got 720
+batch 720 got 800
+batch 800 got 880
 batch 880 got 936
-tickers with prices 936 of 937
-share-ratio tickers 114
+tickers with prices 936 of 936
+share-ratio tickers 115
 naver-filled tickers for None : 0
 dropped 28
   drop ('007070', 'GS리테일', 'jump', np.float64(0.34))
   drop ('005180', '빙그레', 'jump', np.float64(0.54))
-  drop ('094800', '맵스리얼티', 'jump', np.float64(0.47))
+  drop ('094800', '맵스리얼티', 'px mismatch', np.float64(1.75))
   drop ('011810', 'STX', 'px mismatch', np.float64(22.36))
-  drop ('161000', '애경케미칼', 'jump', np.float64(0.59))
   drop ('000070', '삼양홀딩스', 'jump', np.float64(0.46))
+  drop ('161000', '애경케미칼', 'jump', np.float64(0.59))
   drop ('003620', 'KG모빌리티', 'jump', np.float64(0.8))
   drop ('009160', 'SIMPAC', 'jump', np.float64(0.52))
   drop ('001470', '삼부토건', 'px mismatch', np.float64(1.62))
@@ -51,5 +48,5 @@ dropped 28
   drop ('001527', '동양2우B', 'jump', np.float64(1.02))
 saved 431453 rows 479 days 908 tickers
 index rows 478
-intraday raw rows 2161
-intraday bars 1445 days 5 last ['2026-12-10 15:30', 5420.93]
+intraday raw rows 2212
+intraday bars 1496 days 5 last ['2026-12-10 15:30', 5385.3]
