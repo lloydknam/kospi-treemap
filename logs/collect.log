@@ -1,7 +1,7 @@
 naver stocks 936
 naver marketStatus OPEN trade date 2026-12-15 00:00:00 use False
-probe 005930 170,300 2026-12-15T14:42:23+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '170,400', 'localTradedAt': '2026-12-15T14:42:38.085+09:00'} 1630
-probe 000660 1,135,000 2026-12-15T14:42:23+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,135,000', 'localTradedAt': '2026-12-15T14:42:38.085+09:00'} 1630
+probe 005930 171,700 2026-12-15T15:57:22+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '172,500', 'localTradedAt': '2026-12-15T15:58:01.104+09:00'} 1630
+probe 000660 1,155,000 2026-12-15T15:57:24+09:00 OPEN {'tradingSessionType': 'AFTER_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,158,000', 'localTradedAt': '2026-12-15T15:58:01.104+09:00'} 1630
 batch 0 got 80
 batch 80 got 160
 batch 160 got 240
@@ -46,5 +46,5 @@ dropped 26
   drop ('145210', '다이나믹디자인', 'jump', np.float64(9.0))
 saved 435141 rows 482 days 910 tickers
 index rows 482
-intraday raw rows 2485
-intraday bars 1770 days 5 last ['2026-12-15 15:30', 4956.6]
+intraday raw rows 2520
+intraday bars 1805 days 5 last ['2026-12-15 15:30', 5010.04]
