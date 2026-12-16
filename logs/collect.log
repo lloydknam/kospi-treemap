@@ -1,7 +1,7 @@
-naver stocks 935
+naver stocks 936
 naver marketStatus OPEN trade date 2026-12-16 00:00:00 use False
-probe 005930 173,800 2026-12-16T13:30:18+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '173,800', 'localTradedAt': '2026-12-16T13:30:18.922+09:00'} 1630
-probe 000660 1,185,000 2026-12-16T13:30:15+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,184,000', 'localTradedAt': '2026-12-16T13:30:18.922+09:00'} 1630
+probe 005930 173,400 2026-12-16T13:52:23+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '173,350', 'localTradedAt': '2026-12-16T13:52:43.347+09:00'} 1630
+probe 000660 1,181,000 2026-12-16T13:52:24+09:00 OPEN {'tradingSessionType': 'REGULAR_MARKET', 'overMarketStatus': 'OPEN', 'overPrice': '1,181,000', 'localTradedAt': '2026-12-16T13:52:43.347+09:00'} 1630
 batch 0 got 80
 batch 80 got 160
 batch 160 got 240
@@ -13,8 +13,8 @@ batch 560 got 640
 batch 640 got 720
 batch 720 got 800
 batch 800 got 880
-batch 880 got 935
-tickers with prices 935 of 935
+batch 880 got 936
+tickers with prices 936 of 936
 share-ratio tickers 115
 naver-filled tickers for None : 0
 dropped 26
@@ -44,7 +44,7 @@ dropped 26
   drop ('008600', '윌비스', 'jump', np.float64(8.74))
   drop ('145210', '다이나믹디자인', 'jump', np.float64(9.0))
   drop ('019685', '대교우B', 'jump', np.float64(1.0))
-saved 435568 rows 483 days 909 tickers
+saved 436051 rows 483 days 910 tickers
 index rows 482
-intraday raw rows 2412
-intraday bars 1696 days 5 last ['2026-12-16 15:30', 5044.9]
+intraday raw rows 2435
+intraday bars 1719 days 5 last ['2026-12-16 15:30', 5046.34]
