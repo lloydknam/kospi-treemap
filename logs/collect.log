@@ -16,7 +16,7 @@ batch 800 got 880
 batch 880 got 936
 tickers with prices 936 of 936
 share-ratio tickers 115
-naver-filled tickers for 2026-12-24 00:00:00 : 28
+naver-filled tickers for 2026-12-24 00:00:00 : 932
 dropped 26
   drop ('007070', 'GS리테일', 'jump', np.float64(0.34))
   drop ('005180', '빙그레', 'jump', np.float64(0.54))
