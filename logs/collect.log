@@ -45,6 +45,8 @@ dropped 26
   drop ('019685', '대교우B', 'jump', np.float64(1.0))
   drop ('145210', '다이나믹디자인', 'jump', np.float64(9.0))
 saved 441511 rows 489 days 910 tickers
+naver index resp {'stockEndType': 'index', 'itemCode': 'KOSPI', 'reutersCode': 'KOSPI', 'symbolCode': 'KOSPI', 'stockName': '코스피', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/IndexKOSPI.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/IndexKOSPI.png', 'closePrice': '5,246.43', 'compareToPreviousClosePrice': '22.99', 'compareToPreviousPrice': {'code': '2', 'te
+index filled from naver 2026-12-24 00:00:00 5246.43
 index rows 489
 intraday raw rows 2520
 intraday bars 1805 days 5 last ['2026-12-24 15:30', 5246.43]
