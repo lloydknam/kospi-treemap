@@ -20,7 +20,7 @@ naver-filled tickers for None : 0
 dropped 26
   drop ('007070', 'GS리테일', 'jump', np.float64(0.34))
   drop ('005180', '빙그레', 'jump', np.float64(0.54))
-  drop ('094800', '맵스리얼티', 'px mismatch', np.float64(1.65))
+  drop ('094800', '맵스리얼티', 'jump', np.float64(0.47))
   drop ('011810', 'STX', 'px mismatch', np.float64(22.36))
   drop ('000070', '삼양홀딩스', 'jump', np.float64(0.46))
   drop ('161000', '애경케미칼', 'jump', np.float64(0.59))
