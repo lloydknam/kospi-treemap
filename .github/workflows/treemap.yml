@@ -8,10 +8,6 @@ on:
         default: true
   schedule:
     # 백업용. 평소에는 Cloudflare Worker(worker/)가 정시에 실행하고, GitHub 예약은 수 시간 늦게 돌아 자동으로 건너뜀
-    - cron: "23 7 * * 1-5"    # 16:23 KST
-    - cron: "47 8 * * 1-5"    # 17:47 KST
-    - cron: "37 9 * * 1-5"    # 18:37 KST
-    - cron: "53 10 * * 1-5"   # 19:53 KST
     - cron: "17 12 * * 1-5"   # 21:17 KST
 
 permissions:
